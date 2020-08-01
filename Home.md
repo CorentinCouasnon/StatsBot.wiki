@@ -1,6 +1,5 @@
-Welcome to the StatsBot wiki!
-
-League of legends stats provider !
+Bienvenue sur le StatsBot wiki!
+Statistiques sur League Of Legends !
 
 !stats : 
 ![Screenshot command !stats](https://github.com/CorentinCouasnon/StatsBot/blob/master/img/screenshots/stats.png)
