@@ -5,4 +5,4 @@ Statistiques sur League Of Legends !
 ![Screenshot command !stats](https://github.com/CorentinCouasnon/StatsBot/blob/master/img/screenshots/stats.png)
 
 !champs : 
-![Screenshot command !champs](https://github.com/CorentinCouasnon/StatsBot/blob/master/img/screenshots/champs.PNG)
+![Screenshot command !champs](https://github.com/CorentinCouasnon/StatsBot/blob/master/img/screenshots/champs.png)
